@@ -29,7 +29,7 @@ if gh auth status >/dev/null 2>&1 && ! gh extension list | grep -q 'github/gh-st
   gh extension install github/gh-stack
 fi
 
-mkdir -p "$HOME/Screenshots" "$HOME/.config/zsh/config.d"
+mkdir -p "$HOME/Screenshots" "$HOME/.config/zsh/config.d" "$HOME/private/throwaway"
 
 outputs="$HOME/.config/sway/config.d/99-outputs.conf"
 [[ -e "$outputs" ]] || cp "$outputs.example" "$outputs"
